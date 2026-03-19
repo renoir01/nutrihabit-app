@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Assessment - NutriHabit Rwanda</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Primary">
+          <a class="brand" href="index.html" aria-label="NutriHabit Rwanda">
+            <div class="logo" aria-hidden="true"></div>
+            <span>NutriHabit Rwanda</span>
+          </a>
+
+          <div class="nav-links">
+            <a href="index.html" data-i18n="nav_home">Home</a>
+            <a href="assessment.html" aria-current="page" data-i18n="nav_assessment">Assessment</a>
+            <a href="conditions.html" data-i18n="nav_conditions">Conditions</a>
+            <a href="education.html" data-i18n="nav_education">Education</a>
+            <a href="lifestyle.html" data-i18n="nav_lifestyle">Lifestyle</a>
+            <a href="supplements.html" data-i18n="nav_supplements">Supplements</a>
+            <a href="disclaimer.html" data-i18n="nav_disclaimer">Disclaimer</a>
+            <a href="contact.html" data-i18n="nav_contact">Contact</a>
+            <button class="btn btn-ghost" type="button" data-lang-toggle></button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="container">
+      <header class="page-header">
+        <h1 data-i18n="assessment_title">Health Assessment</h1>
+        <p class="lead" data-i18n="assessment_subtitle">
+          This quick tool gives general nutrition and lifestyle guidance.
+        </p>
+      </header>
+
+      <section class="card">
+        <form class="form" data-assessment-form>
+          <div class="field">
+            <label for="age" data-i18n="form_age">Age</label>
+            <input id="age" name="age" type="number" min="10" max="120" required />
+          </div>
+
+          <div class="field">
+            <label for="condition" data-i18n="form_condition">Main goal/condition</label>
+            <select id="condition" name="condition" required>
+              <option value="none" data-i18n="condition_none">General health</option>
+              <option value="diabetes" data-i18n="condition_diabetes">Diabetes</option>
+              <option value="hypertension" data-i18n="condition_hypertension">High blood pressure</option>
+              <option value="weight" data-i18n="condition_weight">Weight management</option>
+              <option value="pregnancy" data-i18n="condition_pregnancy">Pregnancy & breastfeeding</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="weight" data-i18n="form_weight">Weight (kg)</label>
+            <input id="weight" name="weight" type="number" min="25" max="250" step="0.1" required />
+          </div>
+
+          <div class="field">
+            <label for="height" data-i18n="form_height">Height (cm)</label>
+            <input id="height" name="height" type="number" min="120" max="220" required />
+          </div>
+
+          <div class="field">
+            <label for="veggies" data-i18n="form_veggies">How many days per week do you eat vegetables?</label>
+            <select id="veggies" name="veggies" required>
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="water" data-i18n="form_water">How many glasses of water per day?</label>
+            <select id="water" name="water" required>
+              <option value="0">0</option>
+              <option value="2">2</option>
+              <option value="4">4</option>
+              <option value="6">6</option>
+              <option value="8">8</option>
+              <option value="10">10</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="sugary" data-i18n="form_sugary">Sugary drinks per week</label>
+            <select id="sugary" name="sugary" required>
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="5">5+</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="activity" data-i18n="form_activity">Physical activity per week</label>
+            <select id="activity" name="activity" required>
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="5">5+</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit" data-i18n="btn_get_results">Get results</button>
+            <a class="btn btn-secondary" href="disclaimer.html" data-i18n="nav_disclaimer">Disclaimer</a>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="card">
+          <p data-i18n="footer_note">This platform provides general nutrition and lifestyle guidance. It is not a replacement for medical diagnosis or treatment. If symptoms persist or worsen, it is important to seek appropriate professional advice.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
